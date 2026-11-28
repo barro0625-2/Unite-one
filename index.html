@@ -246,7 +246,11 @@
 @media(max-width:460px){.rank-info-backdrop{padding:7px}.rank-info-modal-card{max-height:94vh;border-radius:15px}.rank-info-modal-head h2{font-size:22px}.rank-info-rank-grid{grid-template-columns:1fr}.rank-info-rank-card img{width:66px;height:70px}.rank-info-open{padding:8px 10px;font-size:11px}}
 </style>
 
-</head>
+
+<style id="s1-season-preview-style">
+.s1-season-panel{margin:0 0 18px;padding:20px;border:1px solid rgba(234,190,91,.35);border-radius:18px;background:linear-gradient(135deg,rgba(34,25,60,.96),rgba(67,43,91,.92));color:#fff;box-shadow:0 12px 28px rgba(0,0,0,.16)}.s1-season-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.s1-season-head h2{margin:2px 0 4px;font-size:22px}.s1-season-head p{margin:0;color:#d5c6ec;font-size:12px}.s1-season-icon{font-size:38px}.s1-season-progress{margin-top:16px;padding:14px;border-radius:12px;background:rgba(255,255,255,.07)}.s1-season-progress>strong,.s1-season-progress>span{font-size:12px}.s1-season-progress>span{float:right;color:#ffe6a9;font-weight:800}.s1-season-progress-track{height:8px;margin:10px 0;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.s1-season-progress-track i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e4ae51,#fff0a4);border-radius:99px;transition:width .25s}.s1-season-progress small{font-size:11px;color:#d5c6ec}.s1-season-badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}.s1-season-badge{padding:12px;border:1px solid rgba(255,255,255,.13);border-radius:12px;background:rgba(255,255,255,.055)}.s1-season-badge strong{display:block;font-size:12px}.s1-season-badge span{display:block;margin-top:5px;color:#d5c6ec;font-size:10px;line-height:1.5}.s1-season-footnote{margin:13px 0 0;color:#c8badb;font-size:10px;line-height:1.6}@media(max-width:600px){.s1-season-panel{padding:15px}.s1-season-badges{grid-template-columns:1fr}.s1-season-head h2{font-size:19px}}
+</style>
+\n</head>
 <body>
   <div class="app-shell">
     <header class="topbar">
@@ -380,6 +384,12 @@
           <div><p class="eyebrow" id="leaderboard-page-eyebrow">UNITE-ONE · COMPETITIVE LEADERBOARD</p><h1 id="leaderboard-page-title">排行榜</h1><p class="subheading" id="leaderboard-page-subtitle">查看 1 分鐘、3 分鐘與 5 分鐘排位的傳奇積分排名。進入各模式前 100 名即可取得大集結巔峰資格。</p></div>
           <span class="rank-season-chip">TOP 100</span>
         </div>
+        <section class="s1-season-panel" id="s1-season-panel" aria-label="S1 season overview">
+          <div class="s1-season-head"><div><p class="eyebrow" id="s1-season-eyebrow">UNITE-ONE · SEASON 1</p><h2 id="s1-season-title">S1 · 初始賽季</h2><p id="s1-season-status">賽季功能預覽</p></div><span class="s1-season-icon">🏅</span></div>
+          <div class="s1-season-progress"><strong id="s1-season-games-label">賽季獎勵資格</strong><span id="s1-season-games-count">0 / 10 場排位</span><div class="s1-season-progress-track"><i id="s1-season-progress-fill"></i></div><small id="s1-season-games-note">三種排位模式合計至少 10 場有效對局。</small></div>
+          <div class="s1-season-badges" id="s1-season-badges"></div>
+          <p class="s1-season-footnote" id="s1-season-footnote">目前為功能預覽。賽季結算、徽章發放及 RP 重置尚未啟用，避免影響現有排位資料。</p>
+        </section>
         <section class="rank-board-panel">
           <div class="rank-board-head"><div><p class="eyebrow" id="leaderboard-panel-eyebrow">TOP 100 · LEGENDARY</p><h2 id="leaderboard-panel-title">傳奇排行榜</h2><p class="subheading" id="leaderboard-panel-subtitle">只有傳奇玩家會列入排名；同分時依最高連勝、累積勝場、較早達到該積分的時間排序。</p></div><button class="secondary-btn" id="rank-refresh" type="button">更新排行榜</button></div>
           <div class="rank-board-tabs" id="rank-board-tabs">
@@ -4210,11 +4220,23 @@ window.UNITE_ONE_POKEMON = [
     // Re-check each mode's Top 100 status when the Ranked lobby is rendered so the peak badge is not dependent on visiting the leaderboard tab first.
     Object.keys(RANK_MODES).forEach(key=>loadRankBoard(key));
   }
+  function renderS1SeasonPreview(){
+    const text={
+      'zh-TW':{status:'功能預覽 · S1 尚未正式啟動',qual:'賽季獎勵資格',games:'場排位',note:'三種排位模式合計至少 10 場有效對局。',badges:[['S1 大師','賽季期間達成大師，且完成 10 場有效排位。'],['S1 傳奇','賽季期間達成傳奇，且完成 10 場有效排位。'],['S1 大集結巔峰','結算時任一模式 TOP 100，且完成 10 場有效排位。']],foot:'目前為功能預覽。賽季結算、徽章發放及 RP 重置尚未啟用，避免影響現有排位資料。'},
+      'zh-CN':{status:'功能预览 · S1 尚未正式启动',qual:'赛季奖励资格',games:'场排位',note:'三种排位模式合计至少 10 场有效对局。',badges:[['S1 大师','赛季期间达到大师，且完成 10 场有效排位。'],['S1 传奇','赛季期间达到传奇，且完成 10 场有效排位。'],['S1 大集结巅峰','结算时任一模式 TOP 100，且完成 10 场有效排位。']],foot:'目前为功能预览。赛季结算、徽章发放及 RP 重置尚未启用，以免影响现有排位资料。'},
+      en:{status:'Preview · S1 is not active yet',qual:'Season reward eligibility',games:'ranked games',note:'At least 10 valid ranked games combined across all three modes.',badges:[['S1 Master','Reach Master during the season and complete 10 valid ranked games.'],['S1 Legendary','Reach Legendary during the season and complete 10 valid ranked games.'],['S1 UNITE Peak','Finish in any mode’s TOP 100 at settlement and complete 10 valid ranked games.']],foot:'Preview only. Season settlement, badge awards, and RP reset are not active yet to protect current ranked data.'},
+      ja:{status:'プレビュー · S1 はまだ開始していません',qual:'シーズン報酬条件',games:'ランク戦',note:'3つのモード合計で有効なランク戦を10試合以上。',badges:[['S1 マスター','シーズン中にマスター到達、かつ有効なランク戦10試合。'],['S1 レジェンド','シーズン中にレジェンド到達、かつ有効なランク戦10試合。'],['S1 UNITE ピーク','終了時にいずれかのTOP 100、かつ有効なランク戦10試合。']],foot:'プレビューのみ。現在のランクデータ保護のため、精算・バッジ配布・RPリセットは未実装です。'}
+    }[currentLang]||{};
+    const total=Object.keys(RANK_MODES).reduce((sum,key)=>{const d=rankModeData(key);return sum+(Number(d.wins)||0)+(Number(d.losses)||0);},0);
+    const eligible=Math.min(10,total), badges=text.badges;
+    $('s1-season-status').textContent=text.status;$('s1-season-games-label').textContent=text.qual;$('s1-season-games-count').textContent=`${eligible} / 10 ${text.games}`;$('s1-season-games-note').textContent=text.note;$('s1-season-progress-fill').style.width=`${eligible*10}%`;$('s1-season-badges').innerHTML=badges.map(([name,desc])=>`<div class="s1-season-badge"><strong>🏅 ${esc(name)}</strong><span>${esc(desc)}</span></div>`).join('');$('s1-season-footnote').textContent=text.foot;
+  }
   function renderLeaderboardView(){
     const ui=rankUi();
     $('leaderboard-page-eyebrow').textContent=ui.leaderboardEyebrow;$('leaderboard-panel-eyebrow').textContent=ui.leaderboardPanelEyebrow;$('leaderboard-page-title').textContent=ui.leaderboardTitle;$('leaderboard-page-subtitle').textContent=ui.leaderboardSubtitle;
     $('leaderboard-panel-title').textContent=ui.leaderboardPanelTitle;$('leaderboard-panel-subtitle').textContent=ui.leaderboardPanelSubtitle;
     $('rank-refresh').textContent=ui.refresh;$('rank-board-note').textContent=ui.leaderboardNote;
+    renderS1SeasonPreview();
     document.querySelectorAll('[data-rank-board]').forEach(btn=>{btn.classList.toggle('active',btn.dataset.rankBoard===rankSelectedBoard);btn.textContent=rankTimeLabel(btn.dataset.rankBoard);});
     loadRankBoard(rankSelectedBoard);
   }
