@@ -3972,14 +3972,6 @@ window.UNITE_ONE_POKEMON = [
     'zh-TW': {
       title:'更新日誌', subtitle:'查看 UNITE-ONE 各版本新增功能、調整與修正。', footnote:'版本紀錄依照已加入遊戲的功能整理；較早版本僅列出主要更新。', latest:'最新版本',
       items:[
-        {v:'V2.0.6',title:'マップ分類修正',bullets:['バッフロンとルンパッパをマールスタジアムとキャッチモードの両方に分類。','ピカチュウをマールスタジアムの分類から削除。']},
-        
-        {v:'V2.0.6',title:'Map Classification Correction',bullets:['Bouffalant and Ludicolo are now included in both Mer Stadium and Catch ’Em Mode.','Removed Pikachu from the Mer Stadium category.']},
-        
-        {v:'V2.0.6',title:'地图分类修正',bullets:['爆炸头水牛与乐天河童同时保留在玛尔竞技场和捉来齐对战分类。','移除皮卡丘的玛尔竞技场分类。']},
-        
-        {v:'V2.0.6',title:'地图分类修正',bullets:['爆炸头水牛与乐天河童同时保留在玛尔竞技场和捉来齐对战分类。','移除皮卡丘的玛尔竞技场分类。']},
-        
         {v:'V2.0.7',title:'進化次數資料修正',bullets:['修正可達鴨的本傳進化次數為 1，與可達鴨進化為哥達鴨的進化鏈一致。']},
         {v:'V2.0.6',title:'地圖分類修正',bullets:['爆炸頭水牛與樂天河童同時保留於瑪爾競技場及捉來齊對戰分類。','移除皮卡丘的瑪爾競技場分類。']},
         
@@ -4090,7 +4082,7 @@ window.UNITE_ONE_POKEMON = [
     $('changelog-title').textContent=data.title;
     $('changelog-subtitle').textContent=data.subtitle;
     $('changelog-footnote').textContent=data.footnote;
-    $('changelog-current-version').textContent='V2.0.3';
+    $('changelog-current-version').textContent='V2.0.7';
     box.innerHTML=data.items.map((item,index)=>`<article class="changelog-card ${index===0?'latest':''}"><div class="changelog-card-head"><span class="changelog-version">${esc(item.v)}</span>${index===0?`<span class="changelog-version-badge">${esc(data.latest)}</span>`:''}</div><h2>${esc(item.title)}</h2><ul>${item.bullets.map(line=>`<li>${esc(line)}</li>`).join('')}</ul></article>`).join('');
   }
   function switchView(view){document.querySelectorAll('.view').forEach(x=>x.classList.remove('active-view'));$(`${view}-view`).classList.add('active-view');document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.view===view));if(view==='dex')renderDex();if(view==='stats')renderStats();if(view==='rank')renderRankView();if(view==='leaderboard')renderLeaderboardView();if(view==='changelog')renderChangelog();document.body.classList.toggle('mobile-game-active',view==='game'&&Boolean(game)&&!game.finished&&!$('game-play-screen').classList.contains('hidden'));window.scrollTo({top:0,behavior:'smooth'});}
