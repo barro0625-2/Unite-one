@@ -6168,18 +6168,26 @@ window.uniteOneSaveRankEntry = async (mode, entry) => {
   const user = auth.currentUser;
   if (!user) return { ok:false, reason:"login" };
   if (!/^(m1|m3|m5)$/.test(mode)) throw new Error("Invalid ranked mode.");
+  // Client-side consistency checks: these are guardrails, NOT server-side anti-cheat.
+  const integerField = (name) => {
+    const value = Number(entry?.[name]);
+    if (!Number.isFinite(value) || value < 0 || !Number.isSafeInteger(value)) throw new Error(`Invalid ranked field: ${name}`);
+    return value;
+  };
+  const wins=integerField("wins"), losses=integerField("losses"), streak=integerField("streak"), bestStreak=integerField("bestStreak");
+  const ladderPoints=integerField("ladderPoints"), points=integerField("points");
+  if (streak>wins || bestStreak>wins || streak>bestStreak || wins+losses>100000) throw new Error("Ranked stats failed consistency validation.");
+  if (!['ladder','master','legend'].includes(String(entry.stage))) throw new Error("Invalid ranked stage.");
+  if (entry.stage==='ladder' && ladderPoints>1100) throw new Error("Invalid ladder points.");
+  if (entry.stage==='master' && points>=500) throw new Error("Invalid master points.");
+  if (entry.stage==='legend' && points<500) throw new Error("Invalid legend points.");
   const profileSnapshot = await get(ref(db, `users/${user.uid}/profile`));
   const profile = profileSnapshot.val() || {};
   const nickname = String(profile.nickname || defaultNickname(user)).slice(0, 20);
   const payload = {
     uid: user.uid, nickname, mode,
-    stage: String(entry.stage || "ladder"),
-    ladderPoints: Math.max(0, Number(entry.ladderPoints) || 0),
-    points: Math.max(0, Number(entry.points) || 0),
-    streak: Math.max(0, Number(entry.streak) || 0),
-    bestStreak: Math.max(0, Number(entry.bestStreak) || 0),
-    wins: Math.max(0, Number(entry.wins) || 0),
-    losses: Math.max(0, Number(entry.losses) || 0),
+    stage: String(entry.stage),
+    ladderPoints, points, streak, bestStreak, wins, losses,
     scoreReachedAt: Math.max(0, Number(entry.scoreReachedAt) || Date.now()),
     lastPlayedAt: Math.max(0, Number(entry.lastPlayedAt) || Date.now())
   };
