@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#21051f">
   <meta name="description" content="UNITE-ONE：以九項特徵推理寶可夢大集結角色，包含可遊玩角色與地圖 NPC。">
-  <title>集結一把｜UNITE-ONE V2.0.9</title>
+  <title>集結一把｜UNITE-ONE V2.1.0</title>
   <style>
 :root{--bg:#170414;--bg2:#260720;--panel:#390a2c;--panel2:#4a103b;--line:rgba(255,125,205,.2);--line2:rgba(255,160,220,.34);--text:#f8eaf4;--muted:#c5a6bb;--pink:#ec69bf;--pink2:#a92e83;--green:#185e49;--green-b:#49cba0;--red:#6c263f;--red-b:#ff7d9c;--gold:#e5ba6a;--shadow:0 24px 70px rgba(0,0,0,.3);font-family:Inter,"Noto Sans TC",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(ellipse at 12% 2%,rgba(157,39,119,.28),transparent 34%),radial-gradient(ellipse at 92% 35%,rgba(97,24,82,.2),transparent 31%),var(--bg)}button,input,select{font:inherit}button{cursor:pointer}.app-shell{width:min(1500px,calc(100% - 36px));margin:20px auto 26px;background:linear-gradient(140deg,rgba(72,17,57,.97),rgba(40,8,36,.98));border:1px solid rgba(255,125,205,.13);border-radius:18px;overflow:visible;box-shadow:var(--shadow);min-height:calc(100vh - 46px)}.topbar{height:76px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);background:rgba(40,4,34,.66);border-radius:18px 18px 0 0}.brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;min-width:220px}.brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:linear-gradient(140deg,#f17aca,#8f317e);color:#fff;font-size:22px;box-shadow:0 0 24px rgba(236,105,191,.3)}.brand-word{display:flex;align-items:baseline;gap:12px}.brand-word strong{font-size:19px;letter-spacing:.12em}.brand-word small{font-family:Georgia,serif;font-size:11px;color:#c99cb8;letter-spacing:.2em}.main-nav{display:flex;align-items:center;gap:8px}.nav-btn,.icon-btn,.language-select,.pill-btn,.filter-select{color:var(--muted);background:transparent;border:1px solid transparent;border-radius:999px;padding:11px 17px;transition:.2s}.nav-btn:hover,.nav-btn.active{border-color:var(--line2);color:#ffc2e9;background:rgba(205,65,158,.1)}.top-actions{display:flex;align-items:center;gap:9px}.language-select,.filter-select{border-color:var(--line);background:#2c0925;color:#f5d9eb;padding:10px 32px 10px 13px;outline:none}.icon-btn{width:38px;height:38px;padding:0;border-color:var(--line);font-size:17px;font-weight:800;color:#f5c0e7}.icon-btn:hover{background:rgba(236,105,191,.15)}main{padding:34px 28px 46px;min-height:630px}.view{display:none}.active-view{display:block}.game-heading,.page-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 22px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:.2em;color:#d76ab4;margin:0 0 9px}.game-heading h1,.page-heading h1{font-size:clamp(25px,3.2vw,36px);line-height:1.15;margin:0 0 10px;letter-spacing:.02em}.subheading{margin:0;color:var(--muted);font-size:14px}.round-badge,.total-chip{border:1px solid var(--line);background:rgba(20,1,17,.2);color:#e7b8d7;border-radius:999px;padding:11px 16px;font-weight:700;font-size:12px;white-space:nowrap}.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#f279c2;margin-right:9px;box-shadow:0 0 12px #f279c2}.status-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:13px 16px;background:rgba(41,2,31,.6);border:1px solid var(--line);border-radius:16px;margin-bottom:18px}.status-item{min-width:96px;text-align:center;padding:4px 14px;border-right:1px solid var(--line)}.status-label{display:block;color:#ae88a5;font-size:11px;margin-bottom:4px}.status-item strong{font-size:16px;font-variant-numeric:tabular-nums}.pill-btn{border-color:var(--line);padding:10px 17px;color:#eac0db;font-weight:700}.pill-btn:hover{border-color:var(--line2);background:rgba(236,105,191,.1)}.hint-btn{margin-left:auto}.hint-btn span:first-child{color:var(--gold);margin-right:6px}.reset-btn{color:#f48acb}.howto-bar{display:flex;align-items:center;gap:10px;padding:15px 18px;background:rgba(53,6,43,.75);border:1px solid rgba(255,125,205,.13);border-radius:13px;color:#e9bed9;font-size:13px;margin-bottom:19px}.howto-icon{font-size:16px;color:#b9b2ff}.howto-bar strong{white-space:nowrap;color:#f1c5e1}.howto-bar span:last-child{color:#bd9fb5}.hint-panel{padding:12px 16px;margin:-4px 0 17px;border:1px dashed rgba(229,186,106,.45);background:rgba(229,186,106,.07);border-radius:12px;color:#f4d8a5;font-size:13px}.guess-input-wrap{position:relative;display:flex;align-items:center;gap:12px;padding:6px 7px 6px 18px;border:1px solid rgba(236,105,191,.34);background:rgba(25,2,20,.68);border-radius:999px;max-width:850px;margin:0 auto}.search-icon{font-size:24px;color:#d17cb2;line-height:1}.guess-input-wrap input,.dex-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#fff;padding:12px 0;font-size:15px}.guess-input-wrap input::placeholder,.dex-search input::placeholder{color:#9e7e95}.primary-btn{border:0;color:#fff;font-weight:800;background:linear-gradient(135deg,#e66abe,#a93689);padding:14px 23px;border-radius:999px;box-shadow:0 5px 18px rgba(196,57,148,.2);white-space:nowrap;transition:.2s}.primary-btn:hover{filter:brightness(1.1);transform:translateY(-1px)}.primary-btn span:last-child{margin-left:10px}.input-note{text-align:center;color:#97758e;font-size:11px;margin:9px 0 27px}.suggestions{position:absolute;z-index:8;top:calc(100% + 8px);left:15px;right:100px;background:#24051e;border:1px solid var(--line2);border-radius:13px;padding:6px;box-shadow:var(--shadow);max-height:300px;overflow:auto}.suggestion{display:flex;align-items:center;gap:10px;padding:10px 12px;border:0;background:transparent;color:#f6e5f1;width:100%;text-align:left;border-radius:8px}.suggestion:hover,.suggestion.active{background:rgba(236,105,191,.13)}.suggestion small{color:#a9879e;margin-left:auto;font-size:10px}.mini-avatar,.avatar{display:grid;place-items:center;flex:none;background:linear-gradient(145deg,#a84e94,#522457);border:1px solid rgba(255,208,238,.15);color:#fff;font-weight:900}.mini-avatar{width:27px;height:27px;border-radius:8px;font-size:10px}.table-section{margin-top:2px}.table-title-row{display:flex;align-items:end;justify-content:space-between;margin-bottom:12px}.table-title-row h2,.record-panel h2{font-size:17px;margin:0 0 5px}.table-title-row p{font-size:11px;color:#a9889e;margin:0}.table-count{font-size:12px;color:#dba2c9;border:1px solid var(--line);border-radius:999px;padding:6px 12px}.table-scroll{overflow:auto;border:1px solid var(--line);border-radius:13px;background:rgba(20,1,17,.25)}.guess-table{border-collapse:separate;border-spacing:0;width:100%;min-width:790px;font-size:13px}.guess-table th{padding:14px 13px;text-align:center;background:rgba(65,14,52,.85);color:#caa9c1;font-weight:700;border-bottom:1px solid var(--line);white-space:nowrap}.guess-table th:first-child{text-align:left;padding-left:18px}.guess-table td{padding:10px 12px;text-align:center;border-bottom:1px solid rgba(255,144,206,.12);border-right:1px solid rgba(255,144,206,.08);color:#efdfeb}.guess-table tr:last-child td{border-bottom:0}.guess-table td:first-child{text-align:left;padding-left:15px;min-width:175px}.guess-row{animation:rowIn .25s ease-out}.pokemon-cell{display:flex;align-items:center;gap:10px;font-weight:700}.avatar{width:36px;height:36px;border-radius:10px;font-size:11px;letter-spacing:-.04em}.cell-match{background:rgba(32,120,88,.47)!important;color:#d8fff1!important;box-shadow:inset 0 0 0 1px rgba(85,219,169,.22)}.cell-miss{background:rgba(115,34,61,.44)!important;color:#ffdce6!important;box-shadow:inset 0 0 0 1px rgba(255,112,151,.15)}.cell-neutral{background:rgba(92,55,85,.24)!important}.match-symbol{display:inline-block;margin-right:5px;color:#91edc9;font-size:11px}.miss-symbol{display:inline-block;margin-right:5px;color:#ff9bb2;font-size:11px}.empty-row td{text-align:center!important;color:#98768e;padding:45px 16px!important}.empty-star{display:block;color:#c56ca9;font-size:24px;margin-bottom:8px}.legend-row{display:flex;justify-content:flex-end;gap:18px;color:#a98aa0;font-size:11px;margin-top:11px}.legend-row>span{display:flex;align-items:center;gap:7px}.legend-swatch{width:10px;height:10px;display:inline-block;border-radius:3px}.legend-swatch.correct{background:#38a77b}.legend-swatch.wrong{background:#b54c6a}.result-card{margin-top:22px;padding:22px;border:1px solid rgba(235,113,193,.38);border-radius:16px;background:linear-gradient(130deg,rgba(93,20,70,.65),rgba(34,3,28,.9));box-shadow:0 18px 42px rgba(0,0,0,.16);animation:rowIn .3s ease}.result-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:15px}.result-top h2{margin:0;font-size:22px}.result-pokemon{display:flex;align-items:center;gap:14px}.result-pokemon .avatar{width:58px;height:58px;font-size:15px;border-radius:15px}.result-pokemon h3{margin:0 0 5px;font-size:19px}.result-pokemon p{margin:0;color:#bb9bb3;font-size:12px}.result-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.metric{padding:12px;border:1px solid var(--line);border-radius:11px;text-align:center;background:rgba(20,1,17,.25)}.metric strong{display:block;color:#ef7cc5;font-size:21px;margin-bottom:4px}.metric span{color:#a98ba1;font-size:11px}.result-actions{display:flex;gap:9px;flex-wrap:wrap}.secondary-btn{border:1px solid var(--line2);border-radius:999px;padding:11px 16px;background:transparent;color:#eac4df;font-weight:700}.secondary-btn:hover{background:rgba(236,105,191,.1)}.page-heading{margin-bottom:25px}.total-chip{color:#f0b3dd}.dex-controls{display:flex;gap:12px;margin-bottom:20px}.dex-search{display:flex;align-items:center;gap:11px;padding:0 15px;border:1px solid var(--line);border-radius:999px;background:rgba(22,1,18,.36);flex:1}.dex-search>span{font-size:22px;color:#d17cb2}.dex-search input{padding:13px 0}.filter-select{border-radius:999px;min-width:170px}.dex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:11px}.dex-card{display:flex;align-items:center;gap:11px;text-align:left;padding:12px;border:1px solid rgba(255,125,205,.15);border-radius:13px;background:rgba(28,3,24,.38);color:var(--text);transition:.18s}.dex-card:hover{transform:translateY(-2px);border-color:var(--line2);background:rgba(94,20,72,.4)}.dex-card .avatar{width:40px;height:40px}.dex-card strong{font-size:12px;display:block;margin-bottom:4px}.dex-card small{display:block;color:#a98aa0;font-size:10px}.role-tag{margin-left:auto;font-size:9px;color:#ed9fd0;white-space:nowrap}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:5px 0 24px}.stat-card{padding:19px;border:1px solid var(--line);border-radius:14px;background:rgba(26,2,22,.42)}.stat-card span{display:block;color:#ab8aa0;font-size:11px;margin-bottom:9px}.stat-card strong{font-size:27px;color:#f2a4d6;font-variant-numeric:tabular-nums}.record-panel{padding:18px;border:1px solid var(--line);border-radius:15px;background:rgba(26,2,22,.35)}.record-panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.text-btn{border:0;background:transparent;color:#d987bd;font-size:11px}.recent-item{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid rgba(255,130,204,.1)}.recent-item .avatar{width:33px;height:33px}.recent-item strong{font-size:12px}.recent-item small{display:block;color:#a98aa0;font-size:10px;margin-top:3px}.recent-result{margin-left:auto;font-size:11px;font-weight:700}.won{color:#69d4aa}.lost{color:#ff92ac}.no-records{padding:22px;text-align:center;color:#9c7c93;font-size:12px}.footer{display:flex;justify-content:space-between;gap:18px;padding:17px 28px;border-top:1px solid var(--line);color:#87677f;font-size:9px;letter-spacing:.08em}.footer span:last-child{letter-spacing:0;text-align:right}.modal-backdrop{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:rgba(9,0,8,.76);padding:20px;backdrop-filter:blur(9px)}.modal-card{width:min(530px,100%);position:relative;padding:28px;border:1px solid var(--line2);border-radius:18px;background:#27051f;box-shadow:var(--shadow)}.modal-card h2{margin:0 0 18px;font-size:25px}.modal-close{position:absolute;right:18px;top:13px;border:0;background:transparent;color:#d8b4ce;font-size:27px}.help-content{color:#c6a6bb;font-size:13px;line-height:1.8}.help-content ol{padding-left:20px}.help-content strong{color:#f0c4df}.modal-ok{margin-top:20px}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:30;background:#f2c0df;color:#3a0b2e;padding:11px 18px;border-radius:999px;font-weight:700;font-size:12px;box-shadow:var(--shadow);transition:.2s;max-width:calc(100% - 30px);text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@keyframes rowIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
@@ -1294,6 +1294,27 @@ window.UNITE_ONE_POKEMON = [
     "mega": false
   },
   {
+    "id": "scyther",
+    "en": "Scyther",
+    "tw": "飛天螳螂",
+    "sc": "飞天螳螂",
+    "ja": "ストライク",
+    "role": "allrounder",
+    "damage": "physical",
+    "difficulty": "intermediate",
+    "generation": 1,
+    "evolution": 1,
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "dexNo": 123,
+    "imageId": 123,
+    "playable": true,
+    "maps": [],
+    "mega": false
+  },
+  {
     "id": "scizor",
     "en": "Scizor",
     "tw": "巨鉗螳螂",
@@ -1307,16 +1328,6 @@ window.UNITE_ONE_POKEMON = [
     "types": [
       "bug",
       "steel"
-    ],
-    "typeOptions": [
-      [
-        "bug",
-        "flying"
-      ],
-      [
-        "bug",
-        "steel"
-      ]
     ],
     "dexNo": 212,
     "imageId": 212,
@@ -3971,7 +3982,8 @@ window.UNITE_ONE_POKEMON = [
   const CHANGELOG_TEXTS = {
     'zh-TW': {
       title:'更新日誌', subtitle:'查看 UNITE-ONE 各版本新增功能、調整與修正。', footnote:'版本紀錄依照已加入遊戲的功能整理；較早版本僅列出主要更新。', latest:'最新版本',
-      items:[{v:'V2.0.9',title:'排位計算引擎拆分',bullets:['將排位結算計算流程整理為獨立函式，減少結算邏輯與同步流程的耦合。','此整理仍在前端執行，並非伺服器驗證或防作弊機制；正式排行榜寫入方式暫未更動。']},
+      items:[{v:'V2.1.0',title:'飛天螳螂與巨鉗螳螂資料拆分',bullets:['新增飛天螳螂獨立角色資料（蟲／飛行），並移除巨鉗螳螂混合兩形態的屬性選項，避免角色屬性混淆。']},
+        items:[{v:'V2.0.9',title:'排位計算引擎拆分',bullets:['將排位結算計算流程整理為獨立函式，減少結算邏輯與同步流程的耦合。','此整理仍在前端執行，並非伺服器驗證或防作弊機制；正式排行榜寫入方式暫未更動。']},
         {v:'V2.0.8',title:'排位資料安全遷移準備',bullets:['加入排位資料寫入遷移的準備標記與檢查流程。','目前仍使用原有排行榜同步方式，尚未啟用伺服器驗證或封鎖直接寫入。']},
         {v:'V2.0.7',title:'進化次數資料修正',bullets:['修正可達鴨的本傳進化次數為 1，與可達鴨進化為哥達鴨的進化鏈一致。']},
         {v:'V2.0.6',title:'地圖分類修正',bullets:['爆炸頭水牛與樂天河童同時保留於瑪爾競技場及捉來齊對戰分類。','移除皮卡丘的瑪爾競技場分類。']},
@@ -4002,7 +4014,8 @@ window.UNITE_ONE_POKEMON = [
     },
     'zh-CN': {
       title:'更新日志', subtitle:'查看 UNITE-ONE 各版本新增功能、调整与修复。', footnote:'版本记录根据已加入游戏的功能整理；较早版本仅列出主要更新。', latest:'最新版本',
-      items:[{v:'V2.0.9',title:'排位计算引擎拆分',bullets:['将排位结算计算流程整理为独立函数，减少结算逻辑与同步流程的耦合。','此整理仍在前端执行，并非服务器验证或防作弊机制；正式排行榜写入方式暂未更改。']},
+      items:[{v:'V2.1.0',title:'飞天螳螂与巨钳螳螂资料拆分',bullets:['新增飞天螳螂独立角色资料（虫／飞行），并移除巨钳螳螂混合两形态的属性选项，避免角色属性混淆。']},
+        items:[{v:'V2.0.9',title:'排位计算引擎拆分',bullets:['将排位结算计算流程整理为独立函数，减少结算逻辑与同步流程的耦合。','此整理仍在前端执行，并非服务器验证或防作弊机制；正式排行榜写入方式暂未更改。']},
         {v:'V2.0.8',title:'排位数据安全迁移准备',bullets:['加入排位数据写入迁移的准备标记与检查流程。','目前仍使用原有排行榜同步方式，尚未启用服务器验证或禁止直接写入。']},
         {v:'V2.0.7',title:'进化次数数据修正',bullets:['修正可达鸭的进化次数为 1，与可达鸭进化为哥达鸭的进化链一致。']},
         {v:'V2.0.6',title:'地图分类修正',bullets:['爆炸头水牛与乐天河童同时保留于玛尔竞技场及捉来齐对战分类。','移除皮卡丘的玛尔竞技场分类。']},
@@ -4030,7 +4043,8 @@ window.UNITE_ONE_POKEMON = [
     },
     en: {
       title:'Update Log', subtitle:'Explore new features, adjustments, and fixes in each UNITE-ONE release.', footnote:'Entries summarize features included in the game; older releases list their major changes.', latest:'LATEST',
-      items:[{v:'V2.0.9',title:'Rank Settlement Logic Separation',bullets:['Separated rank settlement calculations into a dedicated function to reduce coupling with synchronization.','This still runs client-side and is not server verification or anti-cheat; the live leaderboard write path remains unchanged.']},
+      items:[{v:'V2.1.0',title:'Scyther and Scizor data separated',bullets:['Added Scyther as a separate Pokémon entry (Bug/Flying) and removed the mixed-form type options from Scizor to avoid confusion.']},
+        items:[{v:'V2.0.9',title:'Rank Settlement Logic Separation',bullets:['Separated rank settlement calculations into a dedicated function to reduce coupling with synchronization.','This still runs client-side and is not server verification or anti-cheat; the live leaderboard write path remains unchanged.']},
         {v:'V2.0.8',title:'Rank Data Security Migration Preparation',bullets:['Added preparation markers and checks for the ranked-data write migration.','The existing leaderboard sync remains active; server verification and direct-write blocking are not enabled yet.']},
         {v:'V2.0.7',title:'Evolution Count Data Fix',bullets:['Corrected Psyduck’s main-series evolution count to 1, reflecting its evolution into Golduck.']},
         {v:'V2.0.6',title:'Map Classification Fix',bullets:['Bouffalant and Ludicolo remain assigned to both Mer Stadium and Catch ’Em Mode.','Removed Pikachu from the Mer Stadium category.']},
@@ -4059,7 +4073,8 @@ window.UNITE_ONE_POKEMON = [
     },
     ja: {
       title:'更新履歴', subtitle:'UNITE-ONE の各バージョンで追加・調整・修正された内容を確認できます。', footnote:'ゲームに実装された内容をもとに記載しています。古いバージョンは主な更新のみ掲載しています。', latest:'最新',
-      items:[{v:'V2.0.9',title:'ランク計算処理の分離',bullets:['ランク結果計算を独立関数に整理し、計算処理と同期処理の結合を軽減。','引き続きクライアント側で実行され、サーバー検証や不正対策ではありません。ランキングへの書き込み方式は変更していません。']},
+      items:[{v:'V2.1.0',title:'ストライクとハッサムのデータ分離',bullets:['ストライク（虫／飛行）を独立したポケモンデータとして追加し、ハッサムの混在する形態属性オプションを削除して混同を防止。']},
+        items:[{v:'V2.0.9',title:'ランク計算処理の分離',bullets:['ランク結果計算を独立関数に整理し、計算処理と同期処理の結合を軽減。','引き続きクライアント側で実行され、サーバー検証や不正対策ではありません。ランキングへの書き込み方式は変更していません。']},
         {v:'V2.0.8',title:'ランクデータ安全移行の準備',bullets:['ランクデータ書き込み移行に向けた準備フラグと確認処理を追加。','現時点では従来のランキング同期を維持し、サーバー検証と直接書き込み禁止は有効化していません。']},
         {v:'V2.0.7',title:'進化回数データ修正',bullets:['コダックの本編での進化回数を1回に修正。ゴルダックへの進化に合わせました。']},
         {v:'V2.0.6',title:'マップ分類修正',bullets:['バッフロンとルンパッパをマールスタジアムとキャッチモードの両方に分類。','ピカチュウをマールスタジアムの分類から削除。']},
@@ -4094,7 +4109,7 @@ window.UNITE_ONE_POKEMON = [
     $('changelog-title').textContent=data.title;
     $('changelog-subtitle').textContent=data.subtitle;
     $('changelog-footnote').textContent=data.footnote;
-    $('changelog-current-version').textContent='V2.0.9';
+    $('changelog-current-version').textContent='V2.1.0';
     box.innerHTML=data.items.map((item,index)=>`<article class="changelog-card ${index===0?'latest':''}"><div class="changelog-card-head"><span class="changelog-version">${esc(item.v)}</span>${index===0?`<span class="changelog-version-badge">${esc(data.latest)}</span>`:''}</div><h2>${esc(item.title)}</h2><ul>${item.bullets.map(line=>`<li>${esc(line)}</li>`).join('')}</ul></article>`).join('');
   }
   function switchView(view){document.querySelectorAll('.view').forEach(x=>x.classList.remove('active-view'));$(`${view}-view`).classList.add('active-view');document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.view===view));if(view==='dex')renderDex();if(view==='stats')renderStats();if(view==='rank')renderRankView();if(view==='leaderboard')renderLeaderboardView();if(view==='changelog')renderChangelog();document.body.classList.toggle('mobile-game-active',view==='game'&&Boolean(game)&&!game.finished&&!$('game-play-screen').classList.contains('hidden'));window.scrollTo({top:0,behavior:'smooth'});}
