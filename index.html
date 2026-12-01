@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#21051f">
   <meta name="description" content="UNITE-ONE：以九項特徵推理寶可夢大集結角色，包含可遊玩角色與地圖 NPC。">
-  <title>集結一把｜UNITE-ONE V2.1.2</title>
+  <title>集結一把｜UNITE-ONE V2.1.3</title>
   <style>
 :root{--bg:#170414;--bg2:#260720;--panel:#390a2c;--panel2:#4a103b;--line:rgba(255,125,205,.2);--line2:rgba(255,160,220,.34);--text:#f8eaf4;--muted:#c5a6bb;--pink:#ec69bf;--pink2:#a92e83;--green:#185e49;--green-b:#49cba0;--red:#6c263f;--red-b:#ff7d9c;--gold:#e5ba6a;--shadow:0 24px 70px rgba(0,0,0,.3);font-family:Inter,"Noto Sans TC",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(ellipse at 12% 2%,rgba(157,39,119,.28),transparent 34%),radial-gradient(ellipse at 92% 35%,rgba(97,24,82,.2),transparent 31%),var(--bg)}button,input,select{font:inherit}button{cursor:pointer}.app-shell{width:min(1500px,calc(100% - 36px));margin:20px auto 26px;background:linear-gradient(140deg,rgba(72,17,57,.97),rgba(40,8,36,.98));border:1px solid rgba(255,125,205,.13);border-radius:18px;overflow:visible;box-shadow:var(--shadow);min-height:calc(100vh - 46px)}.topbar{height:76px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);background:rgba(40,4,34,.66);border-radius:18px 18px 0 0}.brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;min-width:220px}.brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:linear-gradient(140deg,#f17aca,#8f317e);color:#fff;font-size:22px;box-shadow:0 0 24px rgba(236,105,191,.3)}.brand-word{display:flex;align-items:baseline;gap:12px}.brand-word strong{font-size:19px;letter-spacing:.12em}.brand-word small{font-family:Georgia,serif;font-size:11px;color:#c99cb8;letter-spacing:.2em}.main-nav{display:flex;align-items:center;gap:8px}.nav-btn,.icon-btn,.language-select,.pill-btn,.filter-select{color:var(--muted);background:transparent;border:1px solid transparent;border-radius:999px;padding:11px 17px;transition:.2s}.nav-btn:hover,.nav-btn.active{border-color:var(--line2);color:#ffc2e9;background:rgba(205,65,158,.1)}.top-actions{display:flex;align-items:center;gap:9px}.language-select,.filter-select{border-color:var(--line);background:#2c0925;color:#f5d9eb;padding:10px 32px 10px 13px;outline:none}.icon-btn{width:38px;height:38px;padding:0;border-color:var(--line);font-size:17px;font-weight:800;color:#f5c0e7}.icon-btn:hover{background:rgba(236,105,191,.15)}main{padding:34px 28px 46px;min-height:630px}.view{display:none}.active-view{display:block}.game-heading,.page-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 22px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:.2em;color:#d76ab4;margin:0 0 9px}.game-heading h1,.page-heading h1{font-size:clamp(25px,3.2vw,36px);line-height:1.15;margin:0 0 10px;letter-spacing:.02em}.subheading{margin:0;color:var(--muted);font-size:14px}.round-badge,.total-chip{border:1px solid var(--line);background:rgba(20,1,17,.2);color:#e7b8d7;border-radius:999px;padding:11px 16px;font-weight:700;font-size:12px;white-space:nowrap}.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#f279c2;margin-right:9px;box-shadow:0 0 12px #f279c2}.status-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:13px 16px;background:rgba(41,2,31,.6);border:1px solid var(--line);border-radius:16px;margin-bottom:18px}.status-item{min-width:96px;text-align:center;padding:4px 14px;border-right:1px solid var(--line)}.status-label{display:block;color:#ae88a5;font-size:11px;margin-bottom:4px}.status-item strong{font-size:16px;font-variant-numeric:tabular-nums}.pill-btn{border-color:var(--line);padding:10px 17px;color:#eac0db;font-weight:700}.pill-btn:hover{border-color:var(--line2);background:rgba(236,105,191,.1)}.hint-btn{margin-left:auto}.hint-btn span:first-child{color:var(--gold);margin-right:6px}.reset-btn{color:#f48acb}.howto-bar{display:flex;align-items:center;gap:10px;padding:15px 18px;background:rgba(53,6,43,.75);border:1px solid rgba(255,125,205,.13);border-radius:13px;color:#e9bed9;font-size:13px;margin-bottom:19px}.howto-icon{font-size:16px;color:#b9b2ff}.howto-bar strong{white-space:nowrap;color:#f1c5e1}.howto-bar span:last-child{color:#bd9fb5}.hint-panel{padding:12px 16px;margin:-4px 0 17px;border:1px dashed rgba(229,186,106,.45);background:rgba(229,186,106,.07);border-radius:12px;color:#f4d8a5;font-size:13px}.guess-input-wrap{position:relative;display:flex;align-items:center;gap:12px;padding:6px 7px 6px 18px;border:1px solid rgba(236,105,191,.34);background:rgba(25,2,20,.68);border-radius:999px;max-width:850px;margin:0 auto}.search-icon{font-size:24px;color:#d17cb2;line-height:1}.guess-input-wrap input,.dex-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#fff;padding:12px 0;font-size:15px}.guess-input-wrap input::placeholder,.dex-search input::placeholder{color:#9e7e95}.primary-btn{border:0;color:#fff;font-weight:800;background:linear-gradient(135deg,#e66abe,#a93689);padding:14px 23px;border-radius:999px;box-shadow:0 5px 18px rgba(196,57,148,.2);white-space:nowrap;transition:.2s}.primary-btn:hover{filter:brightness(1.1);transform:translateY(-1px)}.primary-btn span:last-child{margin-left:10px}.input-note{text-align:center;color:#97758e;font-size:11px;margin:9px 0 27px}.suggestions{position:absolute;z-index:8;top:calc(100% + 8px);left:15px;right:100px;background:#24051e;border:1px solid var(--line2);border-radius:13px;padding:6px;box-shadow:var(--shadow);max-height:300px;overflow:auto}.suggestion{display:flex;align-items:center;gap:10px;padding:10px 12px;border:0;background:transparent;color:#f6e5f1;width:100%;text-align:left;border-radius:8px}.suggestion:hover,.suggestion.active{background:rgba(236,105,191,.13)}.suggestion small{color:#a9879e;margin-left:auto;font-size:10px}.mini-avatar,.avatar{display:grid;place-items:center;flex:none;background:linear-gradient(145deg,#a84e94,#522457);border:1px solid rgba(255,208,238,.15);color:#fff;font-weight:900}.mini-avatar{width:27px;height:27px;border-radius:8px;font-size:10px}.table-section{margin-top:2px}.table-title-row{display:flex;align-items:end;justify-content:space-between;margin-bottom:12px}.table-title-row h2,.record-panel h2{font-size:17px;margin:0 0 5px}.table-title-row p{font-size:11px;color:#a9889e;margin:0}.table-count{font-size:12px;color:#dba2c9;border:1px solid var(--line);border-radius:999px;padding:6px 12px}.table-scroll{overflow:auto;border:1px solid var(--line);border-radius:13px;background:rgba(20,1,17,.25)}.guess-table{border-collapse:separate;border-spacing:0;width:100%;min-width:790px;font-size:13px}.guess-table th{padding:14px 13px;text-align:center;background:rgba(65,14,52,.85);color:#caa9c1;font-weight:700;border-bottom:1px solid var(--line);white-space:nowrap}.guess-table th:first-child{text-align:left;padding-left:18px}.guess-table td{padding:10px 12px;text-align:center;border-bottom:1px solid rgba(255,144,206,.12);border-right:1px solid rgba(255,144,206,.08);color:#efdfeb}.guess-table tr:last-child td{border-bottom:0}.guess-table td:first-child{text-align:left;padding-left:15px;min-width:175px}.guess-row{animation:rowIn .25s ease-out}.pokemon-cell{display:flex;align-items:center;gap:10px;font-weight:700}.avatar{width:36px;height:36px;border-radius:10px;font-size:11px;letter-spacing:-.04em}.cell-match{background:rgba(32,120,88,.47)!important;color:#d8fff1!important;box-shadow:inset 0 0 0 1px rgba(85,219,169,.22)}.cell-miss{background:rgba(115,34,61,.44)!important;color:#ffdce6!important;box-shadow:inset 0 0 0 1px rgba(255,112,151,.15)}.cell-neutral{background:rgba(92,55,85,.24)!important}.match-symbol{display:inline-block;margin-right:5px;color:#91edc9;font-size:11px}.miss-symbol{display:inline-block;margin-right:5px;color:#ff9bb2;font-size:11px}.empty-row td{text-align:center!important;color:#98768e;padding:45px 16px!important}.empty-star{display:block;color:#c56ca9;font-size:24px;margin-bottom:8px}.legend-row{display:flex;justify-content:flex-end;gap:18px;color:#a98aa0;font-size:11px;margin-top:11px}.legend-row>span{display:flex;align-items:center;gap:7px}.legend-swatch{width:10px;height:10px;display:inline-block;border-radius:3px}.legend-swatch.correct{background:#38a77b}.legend-swatch.wrong{background:#b54c6a}.result-card{margin-top:22px;padding:22px;border:1px solid rgba(235,113,193,.38);border-radius:16px;background:linear-gradient(130deg,rgba(93,20,70,.65),rgba(34,3,28,.9));box-shadow:0 18px 42px rgba(0,0,0,.16);animation:rowIn .3s ease}.result-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:15px}.result-top h2{margin:0;font-size:22px}.result-pokemon{display:flex;align-items:center;gap:14px}.result-pokemon .avatar{width:58px;height:58px;font-size:15px;border-radius:15px}.result-pokemon h3{margin:0 0 5px;font-size:19px}.result-pokemon p{margin:0;color:#bb9bb3;font-size:12px}.result-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.metric{padding:12px;border:1px solid var(--line);border-radius:11px;text-align:center;background:rgba(20,1,17,.25)}.metric strong{display:block;color:#ef7cc5;font-size:21px;margin-bottom:4px}.metric span{color:#a98ba1;font-size:11px}.result-actions{display:flex;gap:9px;flex-wrap:wrap}.secondary-btn{border:1px solid var(--line2);border-radius:999px;padding:11px 16px;background:transparent;color:#eac4df;font-weight:700}.secondary-btn:hover{background:rgba(236,105,191,.1)}.page-heading{margin-bottom:25px}.total-chip{color:#f0b3dd}.dex-controls{display:flex;gap:12px;margin-bottom:20px}.dex-search{display:flex;align-items:center;gap:11px;padding:0 15px;border:1px solid var(--line);border-radius:999px;background:rgba(22,1,18,.36);flex:1}.dex-search>span{font-size:22px;color:#d17cb2}.dex-search input{padding:13px 0}.filter-select{border-radius:999px;min-width:170px}.dex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:11px}.dex-card{display:flex;align-items:center;gap:11px;text-align:left;padding:12px;border:1px solid rgba(255,125,205,.15);border-radius:13px;background:rgba(28,3,24,.38);color:var(--text);transition:.18s}.dex-card:hover{transform:translateY(-2px);border-color:var(--line2);background:rgba(94,20,72,.4)}.dex-card .avatar{width:40px;height:40px}.dex-card strong{font-size:12px;display:block;margin-bottom:4px}.dex-card small{display:block;color:#a98aa0;font-size:10px}.role-tag{margin-left:auto;font-size:9px;color:#ed9fd0;white-space:nowrap}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:5px 0 24px}.stat-card{padding:19px;border:1px solid var(--line);border-radius:14px;background:rgba(26,2,22,.42)}.stat-card span{display:block;color:#ab8aa0;font-size:11px;margin-bottom:9px}.stat-card strong{font-size:27px;color:#f2a4d6;font-variant-numeric:tabular-nums}.record-panel{padding:18px;border:1px solid var(--line);border-radius:15px;background:rgba(26,2,22,.35)}.record-panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.text-btn{border:0;background:transparent;color:#d987bd;font-size:11px}.recent-item{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid rgba(255,130,204,.1)}.recent-item .avatar{width:33px;height:33px}.recent-item strong{font-size:12px}.recent-item small{display:block;color:#a98aa0;font-size:10px;margin-top:3px}.recent-result{margin-left:auto;font-size:11px;font-weight:700}.won{color:#69d4aa}.lost{color:#ff92ac}.no-records{padding:22px;text-align:center;color:#9c7c93;font-size:12px}.footer{display:flex;justify-content:space-between;gap:18px;padding:17px 28px;border-top:1px solid var(--line);color:#87677f;font-size:9px;letter-spacing:.08em}.footer span:last-child{letter-spacing:0;text-align:right}.modal-backdrop{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:rgba(9,0,8,.76);padding:20px;backdrop-filter:blur(9px)}.modal-card{width:min(530px,100%);position:relative;padding:28px;border:1px solid var(--line2);border-radius:18px;background:#27051f;box-shadow:var(--shadow)}.modal-card h2{margin:0 0 18px;font-size:25px}.modal-close{position:absolute;right:18px;top:13px;border:0;background:transparent;color:#d8b4ce;font-size:27px}.help-content{color:#c6a6bb;font-size:13px;line-height:1.8}.help-content ol{padding-left:20px}.help-content strong{color:#f0c4df}.modal-ok{margin-top:20px}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:30;background:#f2c0df;color:#3a0b2e;padding:11px 18px;border-radius:999px;font-weight:700;font-size:12px;box-shadow:var(--shadow);transition:.2s;max-width:calc(100% - 30px);text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@keyframes rowIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
@@ -250,9 +250,11 @@
 <style id="s1-season-preview-style">
 .s1-season-panel{margin:0 0 18px;padding:20px;border:1px solid rgba(234,190,91,.35);border-radius:18px;background:linear-gradient(135deg,rgba(34,25,60,.96),rgba(67,43,91,.92));color:#fff;box-shadow:0 12px 28px rgba(0,0,0,.16)}.s1-season-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.s1-season-head h2{margin:2px 0 4px;font-size:22px}.s1-season-head p{margin:0;color:#d5c6ec;font-size:12px}.s1-season-icon{font-size:38px}.s1-season-progress{margin-top:16px;padding:14px;border-radius:12px;background:rgba(255,255,255,.07)}.s1-season-progress>strong,.s1-season-progress>span{font-size:12px}.s1-season-progress>span{float:right;color:#ffe6a9;font-weight:800}.s1-season-progress-track{height:8px;margin:10px 0;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.s1-season-progress-track i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e4ae51,#fff0a4);border-radius:99px;transition:width .25s}.s1-season-progress small{font-size:11px;color:#d5c6ec}.s1-season-badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}.s1-season-badge{padding:12px;border:1px solid rgba(255,255,255,.13);border-radius:12px;background:rgba(255,255,255,.055)}.s1-season-badge strong{display:block;font-size:12px}.s1-season-badge span{display:block;margin-top:5px;color:#d5c6ec;font-size:10px;line-height:1.5}.s1-season-footnote{margin:13px 0 0;color:#c8badb;font-size:10px;line-height:1.6}@media(max-width:600px){.s1-season-panel{padding:15px}.s1-season-badges{grid-template-columns:1fr}.s1-season-head h2{font-size:19px}}
 
+.season-reset-rules{margin-top:15px;padding:14px;border:1px solid rgba(255,255,255,.13);border-radius:13px;background:rgba(12,5,30,.28)}.season-reset-head h3{margin:0;color:#ffe4a8;font-size:14px}.season-reset-head p{margin:5px 0 10px;color:#d5c6ec;font-size:10px;line-height:1.5}.season-reset-table{display:flex;flex-direction:column;gap:5px}.season-reset-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);gap:5px}.season-reset-cell{min-width:0;padding:8px 7px;border-radius:7px;background:rgba(255,255,255,.055);color:#eee4f5;font-size:10px;line-height:1.4;overflow-wrap:anywhere}.season-reset-header{background:rgba(255,224,160,.12);color:#ffe4a8;font-weight:900}.season-reset-rank{font-weight:800}.season-reset-highlight{background:rgba(255,224,160,.085)}@media(max-width:600px){.season-reset-rules{padding:10px}.season-reset-row{grid-template-columns:minmax(0,.9fr) minmax(0,1.15fr) minmax(0,.9fr);gap:3px}.season-reset-cell{padding:7px 4px;font-size:9px}}
+
 .season-clock{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:15px;padding:14px 16px;border:1px solid rgba(255,224,160,.22);border-radius:13px;background:linear-gradient(120deg,rgba(15,8,36,.55),rgba(114,73,132,.24))}.season-clock-main{display:flex;flex-direction:column;gap:5px;min-width:0}.season-clock-main span{font-size:11px;color:#d9c7e9;font-weight:700}.season-clock-main strong{font-size:clamp(20px,4vw,27px);font-weight:900;letter-spacing:.04em;color:#ffe4a8;font-variant-numeric:tabular-nums}.season-clock-side{display:flex;flex-direction:column;align-items:flex-end;gap:7px;text-align:right}.season-clock-side>span{display:inline-flex;align-items:center;justify-content:center;min-width:42px;padding:5px 10px;border:1px solid rgba(255,224,160,.35);border-radius:999px;background:rgba(255,224,160,.1);color:#ffe4a8;font-size:11px;font-weight:900}.season-clock-side small{color:#d5c6ec;font-size:10px;line-height:1.4}@media(max-width:600px){.season-clock{align-items:flex-start;padding:12px;gap:8px}.season-clock-main strong{font-size:21px}.season-clock-side small{max-width:128px}}
 </style>
-\n
+
 <style id="s1-season-badge-art-style">
 .s1-season-badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:10px!important}.s1-season-badge-art{width:min(100%,150px);aspect-ratio:1;object-fit:cover;border-radius:14px;display:block;box-shadow:0 5px 16px rgba(0,0,0,.24)}.s1-season-badge strong{display:block;font-size:12px}.s1-season-badge span{display:block;margin-top:3px;color:#d5c6ec;font-size:10px;line-height:1.5}
 @media(max-width:600px){.s1-season-badge-art{width:min(100%,120px)}}
@@ -398,8 +400,12 @@
             <div class="season-clock-side"><span id="season-current-number">S1</span><small id="season-next-date">下一賽季開始：2026/12/29</small></div>
           </div>
           <div class="s1-season-progress"><strong id="s1-season-games-label">賽季獎勵資格</strong><span id="s1-season-games-count">0 / 10 場排位</span><div class="s1-season-progress-track"><i id="s1-season-progress-fill"></i></div><small id="s1-season-games-note">三種排位模式合計至少 10 場有效對局。</small></div>
+          <section class="season-reset-rules" aria-labelledby="season-reset-title">
+            <div class="season-reset-head"><h3 id="season-reset-title">賽季段位重置規則</h3><p id="season-reset-description">每 28 天結算一次，1、3、5 分鐘排位分別套用。</p></div>
+            <div id="season-reset-rules" class="season-reset-table" role="table" aria-label="Season rank reset rules"></div>
+          </section>
           <div class="s1-season-badges" id="s1-season-badges"></div>
-          <p class="s1-season-footnote" id="s1-season-footnote">目前為功能預覽。賽季結算、徽章發放及 RP 重置尚未啟用，避免影響現有排位資料。</p>
+          <p class="s1-season-footnote" id="s1-season-footnote">每 28 天結算一次：高級、菁英、專家維持原段位與 RP；大師依積分降至專家；傳奇（含大集結巔峰）重置為大師 0 RP。1、3、5 分鐘模式分別計算。</p>
         </section>
         <section class="rank-board-panel">
           <div class="rank-board-head"><div><p class="eyebrow" id="leaderboard-panel-eyebrow">TOP 100 · LEGENDARY</p><h2 id="leaderboard-panel-title">傳奇排行榜</h2><p class="subheading" id="leaderboard-panel-subtitle">只有傳奇玩家會列入排名；同分時依最高連勝、累積勝場、較早達到該積分的時間排序。</p></div><button class="secondary-btn" id="rank-refresh" type="button">更新排行榜</button></div>
@@ -3764,12 +3770,12 @@ window.UNITE_ONE_POKEMON = [
   const RANK_LADDER=[{name:'高級',icon:RANK_BADGES.high,from:0,tiers:['III','II','I']},{name:'菁英',icon:RANK_BADGES.elite,from:300,tiers:['III','II','I']},{name:'專家',icon:RANK_BADGES.expert,from:600,tiers:['V','IV','III','II','I']}];
   const RANK_MASTER_ICON=RANK_BADGES.master, RANK_LEGEND_ICON=RANK_BADGES.legend, RANK_PEAK_ICON=RANK_BADGES.peak;
   const RANK_LADDER_END=1100, RANK_LEGEND_START=500;
-  const blankRankMode=()=>({stage:'ladder',ladderPoints:0,masterPoints:0,streak:0,bestStreak:0,wins:0,losses:0,scoreReachedAt:Date.now(),lastPlayedAt:0});
+  const blankRankMode=()=>({stage:'ladder',ladderPoints:0,masterPoints:0,streak:0,bestStreak:0,wins:0,losses:0,scoreReachedAt:Date.now(),lastPlayedAt:0,seasonNumber:1});
   const loadRankProfile=()=>{try{const v=JSON.parse(localStorage.getItem('uniteOneRankedV1')||'null');const out={m1:blankRankMode(),m3:blankRankMode(),m5:blankRankMode()};for(const k of Object.keys(out)){if(v&&v[k])out[k]={...out[k],...v[k]};}return out;}catch{return {m1:blankRankMode(),m3:blankRankMode(),m5:blankRankMode()};}};
   let rankProfile=loadRankProfile();
   const saveRankProfile=()=>{try{localStorage.setItem('uniteOneRankedV1',JSON.stringify(rankProfile));}catch{}};
   window.uniteOneGetRankProfile=()=>JSON.parse(JSON.stringify(rankProfile));
-  window.uniteOneApplyCloudRankEntries=entries=>{if(!entries||typeof entries!=='object')return;for(const key of ['m1','m3','m5']){const remote=entries[key];if(!remote)continue;const local=rankModeData(key);if((Number(remote.lastPlayedAt)||0)>=(Number(local.lastPlayedAt)||0)){local.stage=remote.stage==='legend'?'legend':remote.stage==='master'?'master':'ladder';local.ladderPoints=Math.max(0,Number(remote.ladderPoints)||0);local.masterPoints=Math.max(0,Number(remote.points)||0);if(local.stage==='ladder')local.masterPoints=0;local.streak=Math.max(0,Number(remote.streak)||0);local.bestStreak=Math.max(0,Number(remote.bestStreak)||0);local.wins=Math.max(0,Number(remote.wins)||0);local.losses=Math.max(0,Number(remote.losses)||0);local.scoreReachedAt=Math.max(0,Number(remote.scoreReachedAt)||Date.now());local.lastPlayedAt=Math.max(0,Number(remote.lastPlayedAt)||0);}}saveRankProfile();if($('rank-view')?.classList.contains('active-view'))renderRankView();};
+  window.uniteOneApplyCloudRankEntries=entries=>{if(!entries||typeof entries!=='object')return;for(const key of ['m1','m3','m5']){const remote=entries[key];if(!remote)continue;const local=rankModeData(key);if((Number(remote.lastPlayedAt)||0)>=(Number(local.lastPlayedAt)||0)){local.stage=remote.stage==='legend'?'legend':remote.stage==='master'?'master':'ladder';local.ladderPoints=Math.max(0,Number(remote.ladderPoints)||0);local.masterPoints=Math.max(0,Number(remote.points)||0);if(local.stage==='ladder')local.masterPoints=0;local.streak=Math.max(0,Number(remote.streak)||0);local.bestStreak=Math.max(0,Number(remote.bestStreak)||0);local.wins=Math.max(0,Number(remote.wins)||0);local.losses=Math.max(0,Number(remote.losses)||0);local.scoreReachedAt=Math.max(0,Number(remote.scoreReachedAt)||Date.now());local.lastPlayedAt=Math.max(0,Number(remote.lastPlayedAt)||0);local.seasonNumber=Math.max(1,Number(remote.seasonNumber)||1);}}saveRankProfile();if($('rank-view')?.classList.contains('active-view'))renderRankView();};
   const dexFilters={playable:[],maps:[],role:[],damage:[],types:[],evolution:[],generation:[],difficulty:[],mega:[]};
   const blankStats=()=>({played:0,wins:0,streak:0,best:0,bestStreak:0,totalGuesses:0,history:[]});
   const loadStats=()=>{try{const v=JSON.parse(localStorage.getItem('uniteOneStats')||'null');if(!v||typeof v!=='object')return blankStats();const history=Array.isArray(v.history)?v.history:[];let run=0,historyBest=0;for(const record of history){if(record&&record.won){run++;historyBest=Math.max(historyBest,run);}else run=0;}return {...blankStats(),...v,bestStreak:Math.max(Number(v.bestStreak)||0,Number(v.streak)||0,historyBest),history};}catch{return blankStats();}};
@@ -3988,7 +3994,7 @@ window.UNITE_ONE_POKEMON = [
   const CHANGELOG_TEXTS = {
     'zh-TW': {
       title:'更新日誌', subtitle:'查看 UNITE-ONE 各版本新增功能、調整與修正。', footnote:'版本紀錄依照已加入遊戲的功能整理；較早版本僅列出主要更新。', latest:'最新版本',
-      items:[{v:'V2.1.2',title:'四週循環賽季倒數計時',bullets:['在排行榜頁面新增賽季倒數計時，顯示目前賽季與下一季開始日期。','賽季以固定 28 天為週期循環，倒數會自動更新。','段位重置積分規則尚未啟用，暫時保留現有 RP，避免套用錯誤的重置分數。']},{v:'V2.1.1',title:'排位結算積分變化顯示',bullets:['排位挑戰結束後，結果視窗會顯示挑戰前與挑戰後的段位及 RP，並標示本局積分增減。','支援晉級與降級時的段位變化提示，並同步完成四種語言翻譯。']},{v:'V2.1.0',title:'飛天螳螂與巨鉗螳螂資料拆分',bullets:['新增飛天螳螂獨立角色資料（蟲／飛行），並移除巨鉗螳螂混合兩形態的屬性選項，避免角色屬性混淆。']},
+      items:[{v:'V2.1.3',title:'賽季段位重置系統',bullets:['新增每 28 天自動結算的段位重置系統，1、3、5 分鐘排位分別計算。','高級、菁英、專家維持原段位與 RP；大師依 0–499 RP 對應降至專家 V／IV／III／II／I，起始 RP 為 600／700／800／900／1000。','傳奇（含大集結巔峰）不論積分，一律重置為大師 0 RP；賽季重置表同步加入排行榜頁面。'] },{v:'V2.1.1',title:'排位結算積分變化顯示',bullets:['排位挑戰結束後，結果視窗會顯示挑戰前與挑戰後的段位及 RP，並標示本局積分增減。','支援晉級與降級時的段位變化提示，並同步完成四種語言翻譯。']},{v:'V2.1.0',title:'飛天螳螂與巨鉗螳螂資料拆分',bullets:['新增飛天螳螂獨立角色資料（蟲／飛行），並移除巨鉗螳螂混合兩形態的屬性選項，避免角色屬性混淆。']},
         {v:'V2.0.9',title:'排位計算引擎拆分',bullets:['將排位結算計算流程整理為獨立函式，減少結算邏輯與同步流程的耦合。','此整理仍在前端執行，並非伺服器驗證或防作弊機制；正式排行榜寫入方式暫未更動。']},
         {v:'V2.0.8',title:'排位資料安全遷移準備',bullets:['加入排位資料寫入遷移的準備標記與檢查流程。','目前仍使用原有排行榜同步方式，尚未啟用伺服器驗證或封鎖直接寫入。']},
         {v:'V2.0.7',title:'進化次數資料修正',bullets:['修正可達鴨的本傳進化次數為 1，與可達鴨進化為哥達鴨的進化鏈一致。']},
@@ -4020,7 +4026,7 @@ window.UNITE_ONE_POKEMON = [
     },
     'zh-CN': {
       title:'更新日志', subtitle:'查看 UNITE-ONE 各版本新增功能、调整与修复。', footnote:'版本记录根据已加入游戏的功能整理；较早版本仅列出主要更新。', latest:'最新版本',
-      items:[{v:'V2.1.2',title:'四周循环赛季倒计时',bullets:['在排行榜页面新增赛季倒计时，显示当前赛季与下一季开始日期。','赛季以固定 28 天为周期循环，倒计时会自动更新。','段位重置积分规则尚未启用，暂时保留现有 RP，避免套用错误的重置分数。']},{v:'V2.1.1',title:'排位结算积分变化显示',bullets:['排位挑战结束后，结果窗口会显示挑战前与挑战后的段位及 RP，并标示本局积分增减。','支持晋级与降级时的段位变化提示，并同步完成四种语言翻译。']},{v:'V2.1.0',title:'飞天螳螂与巨钳螳螂资料拆分',bullets:['新增飞天螳螂独立角色资料（虫／飞行），并移除巨钳螳螂混合两形态的属性选项，避免角色属性混淆。']},
+      items:[{v:'V2.1.3',title:'赛季段位重置系统',bullets:['新增每 28 天自动结算的段位重置系统，1、3、5 分钟排位分别计算。','高级、菁英、专家维持原段位与 RP；大师依 0–499 RP 对应降至专家 V／IV／III／II／I，起始 RP 为 600／700／800／900／1000。','传奇（含大集结巅峰）不论积分，一律重置为大师 0 RP；赛季重置表同步加入排行榜页面。'] },{v:'V2.1.1',title:'排位结算积分变化显示',bullets:['排位挑战结束后，结果窗口会显示挑战前与挑战后的段位及 RP，并标示本局积分增减。','支持晋级与降级时的段位变化提示，并同步完成四种语言翻译。']},{v:'V2.1.0',title:'飞天螳螂与巨钳螳螂资料拆分',bullets:['新增飞天螳螂独立角色资料（虫／飞行），并移除巨钳螳螂混合两形态的属性选项，避免角色属性混淆。']},
         {v:'V2.0.9',title:'排位计算引擎拆分',bullets:['将排位结算计算流程整理为独立函数，减少结算逻辑与同步流程的耦合。','此整理仍在前端执行，并非服务器验证或防作弊机制；正式排行榜写入方式暂未更改。']},
         {v:'V2.0.8',title:'排位数据安全迁移准备',bullets:['加入排位数据写入迁移的准备标记与检查流程。','目前仍使用原有排行榜同步方式，尚未启用服务器验证或禁止直接写入。']},
         {v:'V2.0.7',title:'进化次数数据修正',bullets:['修正可达鸭的进化次数为 1，与可达鸭进化为哥达鸭的进化链一致。']},
@@ -4049,7 +4055,7 @@ window.UNITE_ONE_POKEMON = [
     },
     en: {
       title:'Update Log', subtitle:'Explore new features, adjustments, and fixes in each UNITE-ONE release.', footnote:'Entries summarize features included in the game; older releases list their major changes.', latest:'LATEST',
-      items:[{v:'V2.1.2',title:'Four-Week Season Countdown',bullets:['Added a season countdown to the leaderboard page, showing the current season and the next season start date.','Seasons now follow a fixed 28-day recurring cycle with a live countdown.','Rank reset scores are not enabled yet, so current RP is preserved until the agreed reset values are applied.']},{v:'V2.1.1',title:'Ranked RP change display',bullets:['After each Ranked challenge, the result dialog now shows the rank and RP before and after the match, along with the RP gained or lost.','Added rank-promotion and demotion status to the result display, with all four languages updated.']},{v:'V2.1.0',title:'Scyther and Scizor data separated',bullets:['Added Scyther as a separate Pokémon entry (Bug/Flying) and removed the mixed-form type options from Scizor to avoid confusion.']},
+      items:[{v:'V2.1.3',title:'Season Rank Reset System',bullets:['Added automatic rank settlement every 28 days, with separate processing for the 1-, 3- and 5-minute modes.','Advanced, Elite and Expert keep their current rank and RP. Master maps to Expert V/IV/III/II/I based on 0–499 RP, starting at 600/700/800/900/1000 RP.','Legendary, including UNITE Peak, always resets to Master 0 RP. The reset table is now shown on the leaderboard page.'] },{v:'V2.1.1',title:'Ranked RP change display',bullets:['After each Ranked challenge, the result dialog now shows the rank and RP before and after the match, along with the RP gained or lost.','Added rank-promotion and demotion status to the result display, with all four languages updated.']},{v:'V2.1.0',title:'Scyther and Scizor data separated',bullets:['Added Scyther as a separate Pokémon entry (Bug/Flying) and removed the mixed-form type options from Scizor to avoid confusion.']},
         {v:'V2.0.9',title:'Rank Settlement Logic Separation',bullets:['Separated rank settlement calculations into a dedicated function to reduce coupling with synchronization.','This still runs client-side and is not server verification or anti-cheat; the live leaderboard write path remains unchanged.']},
         {v:'V2.0.8',title:'Rank Data Security Migration Preparation',bullets:['Added preparation markers and checks for the ranked-data write migration.','The existing leaderboard sync remains active; server verification and direct-write blocking are not enabled yet.']},
         {v:'V2.0.7',title:'Evolution Count Data Fix',bullets:['Corrected Psyduck’s main-series evolution count to 1, reflecting its evolution into Golduck.']},
@@ -4079,7 +4085,7 @@ window.UNITE_ONE_POKEMON = [
     },
     ja: {
       title:'更新履歴', subtitle:'UNITE-ONE の各バージョンで追加・調整・修正された内容を確認できます。', footnote:'ゲームに実装された内容をもとに記載しています。古いバージョンは主な更新のみ掲載しています。', latest:'最新',
-      items:[{v:'V2.1.2',title:'4週間サイクルのシーズンカウントダウン',bullets:['ランキング画面にシーズンカウントダウンを追加し、現在のシーズンと次の開始日を表示。','シーズンは28日ごとに自動更新され、カウントダウンもリアルタイムで更新。','ランクリセットのポイント規則は未適用のため、合意済みの数値を反映するまでは現在のRPを保持。']},{v:'V2.1.1',title:'ランク戦のポイント変動表示',bullets:['ランク戦終了後の結果画面に、挑戦前後のランクとRP、および今回のポイント増減を表示。','ランク昇格・降格時の表示にも対応し、4言語の翻訳を更新。']},{v:'V2.1.0',title:'ストライクとハッサムのデータ分離',bullets:['ストライク（虫／飛行）を独立したポケモンデータとして追加し、ハッサムの混在する形態属性オプションを削除して混同を防止。']},
+      items:[{v:'V2.1.3',title:'シーズンランクリセットシステム',bullets:['28日ごとの自動ランク精算を追加。1分・3分・5分モードは個別に処理します。','アドバンス、エリート、エキスパートは現在のランクとRPを維持。マスターは0～499 RPに応じてエキスパート V／IV／III／II／I（開始RP 600／700／800／900／1000）へ移行。','レジェンド（UNITE ピークを含む）はポイントに関係なくマスター0 RPにリセット。ランキング画面にリセット表を追加。'] },{v:'V2.1.1',title:'ランク戦のポイント変動表示',bullets:['ランク戦終了後の結果画面に、挑戦前後のランクとRP、および今回のポイント増減を表示。','ランク昇格・降格時の表示にも対応し、4言語の翻訳を更新。']},{v:'V2.1.0',title:'ストライクとハッサムのデータ分離',bullets:['ストライク（虫／飛行）を独立したポケモンデータとして追加し、ハッサムの混在する形態属性オプションを削除して混同を防止。']},
         {v:'V2.0.9',title:'ランク計算処理の分離',bullets:['ランク結果計算を独立関数に整理し、計算処理と同期処理の結合を軽減。','引き続きクライアント側で実行され、サーバー検証や不正対策ではありません。ランキングへの書き込み方式は変更していません。']},
         {v:'V2.0.8',title:'ランクデータ安全移行の準備',bullets:['ランクデータ書き込み移行に向けた準備フラグと確認処理を追加。','現時点では従来のランキング同期を維持し、サーバー検証と直接書き込み禁止は有効化していません。']},
         {v:'V2.0.7',title:'進化回数データ修正',bullets:['コダックの本編での進化回数を1回に修正。ゴルダックへの進化に合わせました。']},
@@ -4115,7 +4121,7 @@ window.UNITE_ONE_POKEMON = [
     $('changelog-title').textContent=data.title;
     $('changelog-subtitle').textContent=data.subtitle;
     $('changelog-footnote').textContent=data.footnote;
-    $('changelog-current-version').textContent='V2.1.2';
+    $('changelog-current-version').textContent='V2.1.3';
     box.innerHTML=data.items.map((item,index)=>`<article class="changelog-card ${index===0?'latest':''}"><div class="changelog-card-head"><span class="changelog-version">${esc(item.v)}</span>${index===0?`<span class="changelog-version-badge">${esc(data.latest)}</span>`:''}</div><h2>${esc(item.title)}</h2><ul>${item.bullets.map(line=>`<li>${esc(line)}</li>`).join('')}</ul></article>`).join('');
   }
   function switchView(view){document.querySelectorAll('.view').forEach(x=>x.classList.remove('active-view'));$(`${view}-view`).classList.add('active-view');document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.view===view));if(view==='dex')renderDex();if(view==='stats')renderStats();if(view==='rank')renderRankView();if(view==='leaderboard')renderLeaderboardView();if(view==='changelog')renderChangelog();document.body.classList.toggle('mobile-game-active',view==='game'&&Boolean(game)&&!game.finished&&!$('game-play-screen').classList.contains('hidden'));window.scrollTo({top:0,behavior:'smooth'});}
@@ -4167,7 +4173,7 @@ window.UNITE_ONE_POKEMON = [
     const settlement=calculateRankSettlement(data,won,guessCount,now);saveRankProfile();
     const desc=rankDescriptor(data);
     const afterPoints=desc.points;
-    const entry={mode:key,stage:data.stage,ladderPoints:data.ladderPoints,points:data.stage==='ladder'?data.ladderPoints:data.masterPoints,streak:data.streak,bestStreak:data.bestStreak,wins:data.wins,losses:data.losses,scoreReachedAt:data.scoreReachedAt,lastPlayedAt:now};
+    const entry={mode:key,stage:data.stage,ladderPoints:data.ladderPoints,points:data.stage==='ladder'?data.ladderPoints:data.masterPoints,streak:data.streak,bestStreak:data.bestStreak,wins:data.wins,losses:data.losses,scoreReachedAt:data.scoreReachedAt,lastPlayedAt:now,seasonNumber:data.seasonNumber||getSeasonClock().number};
     if(typeof window.uniteOneSaveRankEntry==='function')window.uniteOneSaveRankEntry(key,entry).then(()=>loadRankBoard(key)).catch(error=>console.warn('Rank cloud sync failed:',error));
     rankResult={won,base:settlement.base,bonus:settlement.bonus,delta:settlement.delta,streak:data.streak,beforePoints,beforeRankLabel,afterPoints,afterRankLabel:desc.label,points:afterPoints,rankLabel:desc.label,demoted:settlement.demoted,promoted:settlement.promoted};return rankResult;
   }
@@ -4189,7 +4195,7 @@ window.UNITE_ONE_POKEMON = [
     applyRankChallengeLanguage();
     updateStatus();rankTimerHandle=setInterval(()=>{if(!rankActive||!game||game.finished){clearInterval(rankTimerHandle);rankTimerHandle=null;return;}const left=rankActive.minutes*60-elapsed();updateStatus();if(left<=0)completeGame(false);},200);
   }
-  function showRankLobby(){$('hint-btn').style.display='';if(rankTimerHandle){clearInterval(rankTimerHandle);rankTimerHandle=null;}rankActive=null;rankResult=null;$('status-time-label').textContent=t('time');$('status-round-label').textContent=t('round');$('status-left-label').textContent=t('left');$('main-title').textContent=t('title');$('main-subtitle').textContent=t('subtitle');$('how-title').textContent=t('howTitle');$('how-text').textContent=t('howText');$('result-modal').classList.add('hidden');$('game-play-screen').classList.add('hidden');$('difficulty-picker').classList.remove('hidden');document.body.classList.remove('mobile-game-active');switchView('rank');}
+  function showRankLobby(){$('hint-btn').style.display='';if(rankTimerHandle){clearInterval(rankTimerHandle);rankTimerHandle=null;}rankActive=null;rankResult=null;applySeasonRankResets();$('status-time-label').textContent=t('time');$('status-round-label').textContent=t('round');$('status-left-label').textContent=t('left');$('main-title').textContent=t('title');$('main-subtitle').textContent=t('subtitle');$('how-title').textContent=t('howTitle');$('how-text').textContent=t('howText');$('result-modal').classList.add('hidden');$('game-play-screen').classList.add('hidden');$('difficulty-picker').classList.remove('hidden');document.body.classList.remove('mobile-game-active');switchView('rank');}
   function rankEmblem(name,src,large=false){return `<img class="rank-emblem" style="${large?'width:90px;height:100px':''}" src="${src}" alt="${esc(name)} ${esc(rankUi().badgeSuffix)}" loading="lazy" onerror="this.style.opacity='.15'">`;}
   const RANK_INFO_TEXTS={
     'zh-TW':{
@@ -4286,10 +4292,10 @@ window.UNITE_ONE_POKEMON = [
     return { number: seasonIndex + 1, start, next, remaining: Math.max(0, next - now) };
   }
   const SEASON_CLOCK_TEXTS = {
-    'zh-TW': { label:'距離賽季更新', next:'下一賽季開始：{date}', status:'每 4 週循環更新', foot:'賽季計時器每 28 天自動進入下一季。段位重置分數規則尚未套用，倒數歸零時會先保留現有 RP，不會擅自清空積分。', days:'天', hours:'時', minutes:'分', seconds:'秒', initial:'初始賽季', season:'第 {n} 賽季' },
-    'zh-CN': { label:'距离赛季更新', next:'下一赛季开始：{date}', status:'每 4 周循环更新', foot:'赛季计时器每 28 天自动进入下一季。段位重置分数规则尚未套用，倒数归零时会先保留现有 RP，不会擅自清空积分。', days:'天', hours:'时', minutes:'分', seconds:'秒', initial:'初始赛季', season:'第 {n} 赛季' },
-    en: { label:'Time until season refresh', next:'Next season begins: {date}', status:'Cycles every 4 weeks', foot:'The season timer advances every 28 days. Rank reset scores are not active yet, so current RP will be preserved when the countdown reaches zero.', days:'d', hours:'h', minutes:'m', seconds:'s', initial:'Launch Season', season:'Season {n}' },
-    ja: { label:'シーズン更新まで', next:'次のシーズン開始：{date}', status:'4週間ごとに更新', foot:'シーズンタイマーは28日ごとに次のシーズンへ進みます。ランクリセットのポイント規則はまだ有効化していないため、カウントダウン終了時も現在のRPは保持されます。', days:'日', hours:'時間', minutes:'分', seconds:'秒', initial:'初期シーズン', season:'シーズン {n}' }
+    'zh-TW': { label:'距離賽季更新', next:'下一賽季開始：{date}', status:'每 4 週循環更新', foot:'每 28 天結算一次：高級、菁英、專家維持原段位與 RP；大師依積分降至專家；傳奇（含大集結巔峰）重置為大師 0 RP。1、3、5 分鐘模式分別計算。', days:'天', hours:'時', minutes:'分', seconds:'秒', initial:'初始賽季', season:'第 {n} 賽季' },
+    'zh-CN': { label:'距离赛季更新', next:'下一赛季开始：{date}', status:'每 4 周循环更新', foot:'每 28 天结算一次：高级、菁英、专家维持原段位与 RP；大师按积分降至专家；传奇（含大集结巅峰）重置为大师 0 RP。1、3、5 分钟模式分别计算。', days:'天', hours:'时', minutes:'分', seconds:'秒', initial:'初始赛季', season:'第 {n} 赛季' },
+    en: { label:'Time until season refresh', next:'Next season begins: {date}', status:'Cycles every 4 weeks', foot:'Every 28 days: Advanced, Elite and Expert keep their rank and RP; Master drops to an Expert tier based on RP; Legendary (including UNITE Peak) resets to Master 0 RP. Each time mode is settled separately.', days:'d', hours:'h', minutes:'m', seconds:'s', initial:'Launch Season', season:'Season {n}' },
+    ja: { label:'シーズン更新まで', next:'次のシーズン開始：{date}', status:'4週間ごとに更新', foot:'28日ごとに精算：アドバンス、エリート、エキスパートはランクとRPを維持。マスターはRPに応じてエキスパートへ降格。レジェンド（UNITE ピークを含む）はマスター0 RPにリセット。各時間モードで個別に処理します。', days:'日', hours:'時間', minutes:'分', seconds:'秒', initial:'初期シーズン', season:'シーズン {n}' }
   };
   function seasonDateText(timestamp) {
     try {
@@ -4300,6 +4306,7 @@ window.UNITE_ONE_POKEMON = [
   }
   function updateSeasonCountdown() {
     const clock = getSeasonClock();
+    applySeasonRankResets();
     const text = SEASON_CLOCK_TEXTS[currentLang] || SEASON_CLOCK_TEXTS['zh-TW'];
     const days = Math.floor(clock.remaining / 86400000);
     const hours = Math.floor((clock.remaining % 86400000) / 3600000);
@@ -4328,6 +4335,78 @@ window.UNITE_ONE_POKEMON = [
     updateSeasonCountdown();
     if (!seasonCountdownTimer) seasonCountdownTimer = setInterval(updateSeasonCountdown, 1000);
   }
+
+  // Seasonal rank settlement. Each of the three time modes is reset independently.
+  // Advanced, Elite and Expert stay unchanged; Master maps to an Expert tier;
+  // Legendary (including UNITE Peak qualification) returns to Master 0 RP.
+  function resetRankModeForSeason(data, nextSeason, seasonStart) {
+    const previousStage = data.stage;
+    if (previousStage === 'legend') {
+      data.stage = 'master';
+      data.ladderPoints = RANK_LADDER_END;
+      data.masterPoints = 0;
+      data.scoreReachedAt = seasonStart;
+    } else if (previousStage === 'master') {
+      const points = Math.max(0, Math.min(499, Number(data.masterPoints) || 0));
+      const expertTierIndex = Math.min(4, Math.floor(points / 100));
+      data.stage = 'ladder';
+      data.ladderPoints = 600 + expertTierIndex * 100;
+      data.masterPoints = 0;
+      data.scoreReachedAt = seasonStart;
+    }
+    data.seasonNumber = nextSeason;
+  }
+
+  function applySeasonRankResets() {
+    // Do not change a player's rank in the middle of an active ranked challenge.
+    if (rankActive) return false;
+    const clock = getSeasonClock();
+    let changed = false;
+    for (const key of ['m1', 'm3', 'm5']) {
+      const data = rankModeData(key);
+      let appliedSeason = Math.max(1, Number(data.seasonNumber) || 1);
+      // Process each missed season once, including when a player was offline for multiple cycles.
+      while (appliedSeason < clock.number) {
+        const nextSeason = appliedSeason + 1;
+        const seasonStart = SEASON_START_MS + (nextSeason - 1) * SEASON_CYCLE_MS;
+        resetRankModeForSeason(data, nextSeason, seasonStart);
+        appliedSeason = nextSeason;
+        changed = true;
+      }
+      if (!Number.isFinite(Number(data.seasonNumber)) || Number(data.seasonNumber) < 1) {
+        data.seasonNumber = clock.number;
+        changed = true;
+      }
+    }
+    if (changed) {
+      saveRankProfile();
+      if (typeof window.uniteOneSaveRankEntry === 'function') {
+        for (const key of ['m1', 'm3', 'm5']) {
+          const data = rankModeData(key);
+          const entry = {stage:data.stage,ladderPoints:data.ladderPoints,points:data.stage==='ladder'?data.ladderPoints:data.masterPoints,streak:data.streak,bestStreak:data.bestStreak,wins:data.wins,losses:data.losses,scoreReachedAt:data.scoreReachedAt,lastPlayedAt:data.lastPlayedAt,seasonNumber:data.seasonNumber};
+          window.uniteOneSaveRankEntry(key, entry).catch(error => console.warn('Season rank reset cloud sync failed:', error));
+        }
+      }
+      if (typeof window.uniteOneRankRefresh === 'function') window.uniteOneRankRefresh();
+    } else {
+      // Stamp legacy local profiles with S1 so later seasons can be settled deterministically.
+      let stamped = false;
+      for (const key of ['m1', 'm3', 'm5']) {
+        const data = rankModeData(key);
+        if (!Number.isFinite(Number(data.seasonNumber)) || Number(data.seasonNumber) < 1) {
+          data.seasonNumber = 1;
+          stamped = true;
+        }
+      }
+      if (stamped) saveRankProfile();
+    }
+    return changed;
+  }
+
+  window.uniteOneGetSeasonNumber = () => getSeasonClock().number;
+  window.uniteOneApplySeasonRankResets = () => applySeasonRankResets();
+  window.uniteOneGetRankSeasonState = () => ({seasonNumber:getSeasonClock().number, profile:JSON.parse(JSON.stringify(rankProfile))});
+
   function renderS1SeasonPreview(){
     const clock = updateSeasonCountdown();
     const text = SEASON_CLOCK_TEXTS[currentLang] || SEASON_CLOCK_TEXTS['zh-TW'];
@@ -4341,6 +4420,25 @@ window.UNITE_ONE_POKEMON = [
     $('s1-season-eyebrow').textContent = `UNITE-ONE · SEASON ${clock.number}`;
     $('s1-season-title').textContent = `S${clock.number} · ${seasonTitle}`;
     $('s1-season-status').textContent = text.status;
+    const resetRulesText = {
+      'zh-TW': {title:'賽季段位重置規則',description:'每 28 天結算一次，1、3、5 分鐘排位分別套用。',headers:['賽季結束段位','結算時積分','新賽季起始段位'],high:'高級',elite:'菁英',expert:'專家',master:'大師',masterRows:[['0–99 RP','專家 V · 600 RP'],['100–199 RP','專家 IV · 700 RP'],['200–299 RP','專家 III · 800 RP'],['300–399 RP','專家 II · 900 RP'],['400–499 RP','專家 I · 1000 RP']],legend:'傳奇（含大集結巔峰）',legendResult:'大師 · 0 RP',unchanged:'不限',keep:rank=>'不重置 · '+rank+' RP 不變'},
+      'zh-CN': {title:'赛季段位重置规则',description:'每 28 天结算一次，1、3、5 分钟排位分别处理。',headers:['赛季结束段位','结算时积分','新赛季起始段位'],high:'高级',elite:'菁英',expert:'专家',master:'大师',masterRows:[['0–99 RP','专家 V · 600 RP'],['100–199 RP','专家 IV · 700 RP'],['200–299 RP','专家 III · 800 RP'],['300–399 RP','专家 II · 900 RP'],['400–499 RP','专家 I · 1000 RP']],legend:'传奇（含大集结巅峰）',legendResult:'大师 · 0 RP',unchanged:'不限',keep:rank=>'不重置 · '+rank+' RP 不变'},
+      en: {title:'Season Rank Reset Rules',description:'Settled every 28 days. The 1-, 3- and 5-minute modes are processed independently.',headers:['Rank at season end','RP at settlement','New season rank'],high:'Advanced',elite:'Elite',expert:'Expert',master:'Master',masterRows:[['0–99 RP','Expert V · 600 RP'],['100–199 RP','Expert IV · 700 RP'],['200–299 RP','Expert III · 800 RP'],['300–399 RP','Expert II · 900 RP'],['400–499 RP','Expert I · 1000 RP']],legend:'Legendary (including UNITE Peak)',legendResult:'Master · 0 RP',unchanged:'Any',keep:rank=>'No reset · '+rank+' RP unchanged'},
+      ja: {title:'シーズンランクリセット規則',description:'28日ごとに精算。1分・3分・5分モードは個別に処理します。',headers:['シーズン終了時','精算時RP','次シーズン開始時'],high:'アドバンス',elite:'エリート',expert:'エキスパート',master:'マスター',masterRows:[['0–99 RP','エキスパート V · 600 RP'],['100–199 RP','エキスパート IV · 700 RP'],['200–299 RP','エキスパート III · 800 RP'],['300–399 RP','エキスパート II · 900 RP'],['400–499 RP','エキスパート I · 1000 RP']],legend:'レジェンド（UNITE ピークを含む）',legendResult:'マスター · 0 RP',unchanged:'すべて',keep:rank=>'リセットなし · '+rank+' RPを維持'}
+    }[currentLang] || {};
+    $('season-reset-title').textContent = resetRulesText.title;
+    $('season-reset-description').textContent = resetRulesText.description;
+    const resetRows = [
+      [resetRulesText.high, resetRulesText.unchanged, resetRulesText.keep(resetRulesText.high)],
+      [resetRulesText.elite, resetRulesText.unchanged, resetRulesText.keep(resetRulesText.elite)],
+      [resetRulesText.expert, resetRulesText.unchanged, resetRulesText.keep(resetRulesText.expert)],
+      ...resetRulesText.masterRows.map(([range,target]) => [resetRulesText.master, range, target]),
+      [resetRulesText.legend, resetRulesText.unchanged, resetRulesText.legendResult]
+    ];
+    const headerHtml = resetRulesText.headers.map(label => `<div class="season-reset-cell season-reset-header" role="columnheader">${esc(label)}</div>`).join('');
+    const bodyHtml = resetRows.map((row,index) => `<div class="season-reset-row" role="row">${row.map((value,cell)=>`<div class="season-reset-cell ${cell===0?'season-reset-rank':''} ${(index>=3&&index<=7)?'season-reset-highlight':''}" role="cell">${esc(value)}</div>`).join('')}</div>`).join('');
+    $('season-reset-rules').innerHTML = `<div class="season-reset-row season-reset-row-head" role="row">${headerHtml}</div>${bodyHtml}`;
+
     const total=Object.keys(RANK_MODES).reduce((sum,key)=>{const d=rankModeData(key);return sum+(Number(d.wins)||0)+(Number(d.losses)||0);},0);
     const eligible=Math.min(10,total), badges=rewardText.badges;
     $('s1-season-games-label').textContent=rewardText.qual;
@@ -4373,7 +4471,8 @@ window.UNITE_ONE_POKEMON = [
         else if(result?.error){box.innerHTML=`<div class="rank-empty">${rankText('readFailed',{error:esc(result.error)})}</div>`;return;}
       }catch(error){box.innerHTML=`<div class="rank-empty">${rankText('loadFailed',{error:esc(error.message||error)})}</div>`;return;}
     }else{box.innerHTML=`<div class="rank-empty">${ui.notReady}</div>`;return;}
-    entries=entries.filter(x=>x&&x.stage==='legend'&&Number(x.points)>=RANK_LEGEND_START).sort((a,b)=>(Number(b.points)||0)-(Number(a.points)||0)||(Number(b.bestStreak)||0)-(Number(a.bestStreak)||0)||(Number(b.wins)||0)-(Number(a.wins)||0)||(Number(a.scoreReachedAt)||0)-(Number(b.scoreReachedAt)||0));
+    const currentSeason = Number(window.uniteOneGetSeasonNumber?.() || 1);
+    entries=entries.filter(x=>x&&x.stage==='legend'&&Number(x.points)>=RANK_LEGEND_START&&(Number(x.seasonNumber)||1)===currentSeason).sort((a,b)=>(Number(b.points)||0)-(Number(a.points)||0)||(Number(b.bestStreak)||0)-(Number(a.bestStreak)||0)||(Number(b.wins)||0)-(Number(a.wins)||0)||(Number(a.scoreReachedAt)||0)-(Number(b.scoreReachedAt)||0));
     rankBoardCache[key]=entries;
     const ownUid=window.uniteOneAuthUser?.uid,ownRank=ownUid?entries.findIndex(e=>e.uid===ownUid):-1;
     const ownCard=document.querySelector(`.rank-mode-card[data-rank-mode-card="${key}"]`);
@@ -6235,24 +6334,39 @@ onAuthStateChanged(auth, user => {
         for (const mode of ["m1", "m3", "m5"]) {
           const local = localProfile[mode];
           const remote = cloudEntries?.[mode];
-          const localHasData = local && ((local.ladderPoints || 0) > 0 || (local.masterPoints || 0) > 0 || (local.wins || 0) > 0 || (local.losses || 0) > 0);
-          if (!remote && localHasData) {
-            await window.uniteOneSaveRankEntry(mode, {
-              stage:local.stage, ladderPoints:local.ladderPoints, points:local.stage === "ladder" ? local.ladderPoints : local.masterPoints,
-              streak:local.streak, bestStreak:local.bestStreak, wins:local.wins, losses:local.losses, scoreReachedAt:local.scoreReachedAt, lastPlayedAt:local.lastPlayedAt
-            });
-          } else if (remote) {
+          const localHasData = local && ((local.ladderPoints || 0) > 0 || (local.masterPoints || 0) > 0 || (local.wins || 0) > 0 || (local.losses || 0) > 0 || local.stage === "master" || local.stage === "legend");
+          if (remote) {
+            const localSeason = Math.max(1, Number(local?.seasonNumber) || 1);
+            const remoteSeason = Math.max(1, Number(remote.seasonNumber) || 1);
             const localTime = Number(local?.lastPlayedAt) || 0;
             const remoteTime = Number(remote.lastPlayedAt) || 0;
-            if (localHasData && localTime > remoteTime) {
-              await window.uniteOneSaveRankEntry(mode, {
-                stage:local.stage, ladderPoints:local.ladderPoints, points:local.stage === "ladder" ? local.ladderPoints : local.masterPoints,
-                streak:local.streak, bestStreak:local.bestStreak, wins:local.wins, losses:local.losses, scoreReachedAt:local.scoreReachedAt, lastPlayedAt:local.lastPlayedAt
-              });
-            } else apply[mode] = remote;
+            if (!localHasData || remoteSeason > localSeason || (remoteSeason === localSeason && remoteTime >= localTime)) {
+              apply[mode] = remote;
+            }
           }
         }
         if (typeof window.uniteOneApplyCloudRankEntries === "function") window.uniteOneApplyCloudRankEntries(apply);
+        if (typeof window.uniteOneApplySeasonRankResets === "function") window.uniteOneApplySeasonRankResets();
+        const mergedProfile = window.uniteOneGetRankProfile();
+        const currentSeason = Number(window.uniteOneGetSeasonNumber?.() || 1);
+        for (const mode of ["m1", "m3", "m5"]) {
+          const local = mergedProfile[mode];
+          const remote = cloudEntries?.[mode];
+          const localHasData = local && ((local.ladderPoints || 0) > 0 || (local.masterPoints || 0) > 0 || (local.wins || 0) > 0 || (local.losses || 0) > 0 || local.stage === "master" || local.stage === "legend");
+          const localSeason = Math.max(1, Number(local?.seasonNumber) || currentSeason);
+          const remoteSeason = Math.max(1, Number(remote?.seasonNumber) || 1);
+          const localTime = Number(local?.lastPlayedAt) || 0;
+          const remoteTime = Number(remote?.lastPlayedAt) || 0;
+          const needsSeasonWrite = Boolean(remote && localSeason > remoteSeason);
+          const needsLocalWrite = Boolean(remote && localSeason === remoteSeason && localHasData && localTime > remoteTime);
+          if ((!remote && localHasData) || needsSeasonWrite || needsLocalWrite) {
+            await window.uniteOneSaveRankEntry(mode, {
+              stage:local.stage, ladderPoints:local.ladderPoints, points:local.stage === "ladder" ? local.ladderPoints : local.masterPoints,
+              streak:local.streak, bestStreak:local.bestStreak, wins:local.wins, losses:local.losses, scoreReachedAt:local.scoreReachedAt, lastPlayedAt:local.lastPlayedAt,
+              seasonNumber:local.seasonNumber || currentSeason
+            });
+          }
+        }
       } catch (error) { console.warn("Could not sync ranked progress:", error); }
       if (typeof window.uniteOneRankRefresh === "function") window.uniteOneRankRefresh();
     })();
@@ -6276,6 +6390,8 @@ window.uniteOneSaveRankEntry = async (mode, entry) => {
   };
   const wins=integerField("wins"), losses=integerField("losses"), streak=integerField("streak"), bestStreak=integerField("bestStreak");
   const ladderPoints=integerField("ladderPoints"), points=integerField("points");
+  const seasonNumber=integerField("seasonNumber");
+  if (seasonNumber < 1 || seasonNumber > Number(window.uniteOneGetSeasonNumber?.() || seasonNumber)) throw new Error("Invalid season number.");
   if (streak>wins || bestStreak>wins || streak>bestStreak || wins+losses>100000) throw new Error("Ranked stats failed consistency validation.");
   if (!['ladder','master','legend'].includes(String(entry.stage))) throw new Error("Invalid ranked stage.");
   if (entry.stage==='ladder' && ladderPoints>1100) throw new Error("Invalid ladder points.");
@@ -6287,7 +6403,7 @@ window.uniteOneSaveRankEntry = async (mode, entry) => {
   const payload = {
     uid: user.uid, nickname, mode,
     stage: String(entry.stage),
-    ladderPoints, points, streak, bestStreak, wins, losses,
+    ladderPoints, points, streak, bestStreak, wins, losses, seasonNumber,
     scoreReachedAt: Math.max(0, Number(entry.scoreReachedAt) || Date.now()),
     lastPlayedAt: Math.max(0, Number(entry.lastPlayedAt) || Date.now())
   };
